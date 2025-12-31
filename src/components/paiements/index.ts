@@ -1,0 +1,1 @@
+export { PaiementsList } from './PaiementsList';

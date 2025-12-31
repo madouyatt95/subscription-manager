@@ -1,0 +1,7 @@
+{
+    "env": {
+        "NEXT_PUBLIC_SUPABASE_URL": "https://payjiedqbiredmqmbtyf.supabase.co",
+        "NEXT_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBheWppZWRxYmlyZWRtcW1idHlmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjU3MTA1ODgsImV4cCI6MjA4MTI4NjU4OH0.MFmhjCvgTxEIUbxxu82_xKoje6gCXAoSnYgC7jZb8zU",
+        "NEXT_PUBLIC_VAPID_PUBLIC_KEY": "BFi14q0FVy3oT0skp1u1ZhlO1vU7I6RKeG-VYIjHEMj9jCFs2olwy4Ar_R7tOq_IZQVsapLojE112-6KBmgE2dA"
+    }
+}
